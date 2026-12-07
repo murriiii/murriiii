@@ -60,6 +60,8 @@ infra        docker · linux · postgres · redis · cloudflare
 <summary><h4 align='center'>Recent Matches</h4></summary>
 <table align='center'>
 <tr><th></th><th>Champion</th><th>K/D/A</th><th>KDA</th><th>CS</th><th>Result</th></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vi.png' width='28'/></td><td><b>Vi</b></td><td align='center'>9/21/15</td><td align='center'>1.1</td><td align='center'>57</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Naafiri.png' width='28'/></td><td><b>Naafiri</b></td><td align='center'>3/11/4</td><td align='center'>0.6</td><td align='center'>140</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Seraphine.png' width='28'/></td><td><b>Seraphine</b></td><td align='center'>7/7/26</td><td align='center'>4.7</td><td align='center'>45</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kayle.png' width='28'/></td><td><b>Kayle</b></td><td align='center'>7/6/6</td><td align='center'>2.2</td><td align='center'>167</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kayle.png' width='28'/></td><td><b>Kayle</b></td><td align='center'>10/10/4</td><td align='center'>1.4</td><td align='center'>209</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
@@ -68,8 +70,6 @@ infra        docker · linux · postgres · redis · cloudflare
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nautilus.png' width='28'/></td><td><b>Nautilus</b></td><td align='center'>4/14/12</td><td align='center'>1.1</td><td align='center'>10</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Milio.png' width='28'/></td><td><b>Milio</b></td><td align='center'>1/4/5</td><td align='center'>1.5</td><td align='center'>14</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Malphite.png' width='28'/></td><td><b>Malphite</b></td><td align='center'>5/15/23</td><td align='center'>1.9</td><td align='center'>164</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Urgot.png' width='28'/></td><td><b>Urgot</b></td><td align='center'>15/4/2</td><td align='center'>4.2</td><td align='center'>201</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kayle.png' width='28'/></td><td><b>Kayle</b></td><td align='center'>10/10/2</td><td align='center'>1.2</td><td align='center'>341</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
 </table>
 </details>
 <!---LOL-STATS-END-HERE--->
