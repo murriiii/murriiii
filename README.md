@@ -48,8 +48,8 @@ infra        docker · linux · postgres · redis · cloudflare
 <h3 align='center'>i know i'm a noob, but even a noob has pride :D - ムラット#2349</h3><table align='center'><tr></tr>
 <tr align='left'><th><pre>Lane Distribution (Last 100 Games)
 -------------------------
-<img src='readme-lol-items/loading_Mid.gif' alt='drawing' width='400'/>
 <img src='readme-lol-items/loading_Top.gif' alt='drawing' width='400'/>
+<img src='readme-lol-items/loading_Mid.gif' alt='drawing' width='400'/>
 <img src='readme-lol-items/loading_Support.gif' alt='drawing' width='400'/>
 -------------------------
 <img align='center' src='readme-lol-items/extra_info.gif' alt='drawing' width='350'/></pre></th><th><pre>Top 3 Champion Masteries
@@ -60,16 +60,16 @@ infra        docker · linux · postgres · redis · cloudflare
 <summary><h4 align='center'>Recent Matches</h4></summary>
 <table align='center'>
 <tr><th></th><th>Champion</th><th>K/D/A</th><th>KDA</th><th>CS</th><th>Result</th></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yorick.png' width='28'/></td><td><b>Yorick</b></td><td align='center'>1/8/4</td><td align='center'>0.6</td><td align='center'>255</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Naafiri.png' width='28'/></td><td><b>Naafiri</b></td><td align='center'>7/10/9</td><td align='center'>1.6</td><td align='center'>200</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Veigar.png' width='28'/></td><td><b>Veigar</b></td><td align='center'>8/13/18</td><td align='center'>2.0</td><td align='center'>203</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kayle.png' width='28'/></td><td><b>Kayle</b></td><td align='center'>11/10/8</td><td align='center'>1.9</td><td align='center'>236</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Malzahar.png' width='28'/></td><td><b>Malzahar</b></td><td align='center'>12/14/16</td><td align='center'>2.0</td><td align='center'>248</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Malzahar.png' width='28'/></td><td><b>Malzahar</b></td><td align='center'>5/8/6</td><td align='center'>1.4</td><td align='center'>173</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Camille.png' width='28'/></td><td><b>Camille</b></td><td align='center'>4/8/5</td><td align='center'>1.1</td><td align='center'>45</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Seraphine.png' width='28'/></td><td><b>Seraphine</b></td><td align='center'>1/8/13</td><td align='center'>1.8</td><td align='center'>60</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leona.png' width='28'/></td><td><b>Leona</b></td><td align='center'>3/4/17</td><td align='center'>5.0</td><td align='center'>9</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vi.png' width='28'/></td><td><b>Vi</b></td><td align='center'>1/15/6</td><td align='center'>0.5</td><td align='center'>50</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Urgot.png' width='28'/></td><td><b>Urgot</b></td><td align='center'>14/9/6</td><td align='center'>2.2</td><td align='center'>193</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pantheon.png' width='28'/></td><td><b>Pantheon</b></td><td align='center'>9/11/4</td><td align='center'>1.2</td><td align='center'>191</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Illaoi.png' width='28'/></td><td><b>Illaoi</b></td><td align='center'>7/6/5</td><td align='center'>2.0</td><td align='center'>224</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TahmKench.png' width='28'/></td><td><b>TahmKench</b></td><td align='center'>4/5/1</td><td align='center'>1.0</td><td align='center'>187</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kayle.png' width='28'/></td><td><b>Kayle</b></td><td align='center'>0/9/7</td><td align='center'>0.8</td><td align='center'>135</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MissFortune.png' width='28'/></td><td><b>MissFortune</b></td><td align='center'>9/6/7</td><td align='center'>2.7</td><td align='center'>147</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MissFortune.png' width='28'/></td><td><b>MissFortune</b></td><td align='center'>3/3/6</td><td align='center'>3.0</td><td align='center'>187</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>10/12/9</td><td align='center'>1.6</td><td align='center'>213</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TahmKench.png' width='28'/></td><td><b>TahmKench</b></td><td align='center'>4/6/12</td><td align='center'>2.7</td><td align='center'>202</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TahmKench.png' width='28'/></td><td><b>TahmKench</b></td><td align='center'>1/1/0</td><td align='center'>1.0</td><td align='center'>53</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
 </table>
 </details>
 <!---LOL-STATS-END-HERE--->
