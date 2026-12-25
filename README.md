@@ -51,7 +51,6 @@ infra        docker · linux · postgres · redis · cloudflare
 <img src='readme-lol-items/loading_Top.gif' alt='drawing' width='400'/>
 <img src='readme-lol-items/loading_Jungle.gif' alt='drawing' width='400'/>
 <img src='readme-lol-items/loading_Support.gif' alt='drawing' width='400'/>
-<img src='readme-lol-items/loading_Mid.gif' alt='drawing' width='400'/>
 -------------------------
 <img align='center' src='readme-lol-items/extra_info.gif' alt='drawing' width='350'/></pre></th><th><pre>Top 3 Champion Masteries
 ------------------------
@@ -61,16 +60,16 @@ infra        docker · linux · postgres · redis · cloudflare
 <summary><h4 align='center'>Recent Matches</h4></summary>
 <table align='center'>
 <tr><th></th><th>Champion</th><th>K/D/A</th><th>KDA</th><th>CS</th><th>Result</th></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>7/13/7</td><td align='center'>1.1</td><td align='center'>112</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>6/0/16</td><td align='center'>22.0</td><td align='center'>36</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>7/9/7</td><td align='center'>1.6</td><td align='center'>158</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>0/1/0</td><td align='center'>0.0</td><td align='center'>0</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TahmKench.png' width='28'/></td><td><b>TahmKench</b></td><td align='center'>0/0/0</td><td align='center'>0.0</td><td align='center'>0</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>0/0/0</td><td align='center'>0.0</td><td align='center'>0</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
+<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>6/8/6</td><td align='center'>1.5</td><td align='center'>154</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>8/9/10</td><td align='center'>2.0</td><td align='center'>215</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lillia.png' width='28'/></td><td><b>Lillia</b></td><td align='center'>4/11/6</td><td align='center'>0.9</td><td align='center'>145</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
 <tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Urgot.png' width='28'/></td><td><b>Urgot</b></td><td align='center'>4/5/1</td><td align='center'>1.0</td><td align='center'>141</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>17/14/10</td><td align='center'>1.9</td><td align='center'>194</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Urgot.png' width='28'/></td><td><b>Urgot</b></td><td align='center'>5/7/11</td><td align='center'>2.3</td><td align='center'>221</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>13/4/6</td><td align='center'>4.8</td><td align='center'>118</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>10/8/6</td><td align='center'>2.0</td><td align='center'>263</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Teemo.png' width='28'/></td><td><b>Teemo</b></td><td align='center'>5/8/7</td><td align='center'>1.5</td><td align='center'>135</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png' width='28'/></td><td><b>Quinn</b></td><td align='center'>17/13/9</td><td align='center'>2.0</td><td align='center'>159</td><td align='center'><img src='https://img.shields.io/badge/WIN-27AE60?style=flat-square'/></td></tr>
-<tr><td><img src='https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TahmKench.png' width='28'/></td><td><b>TahmKench</b></td><td align='center'>6/15/7</td><td align='center'>0.9</td><td align='center'>123</td><td align='center'><img src='https://img.shields.io/badge/LOSS-E74C3C?style=flat-square'/></td></tr>
 </table>
 </details>
 <!---LOL-STATS-END-HERE--->
